@@ -1,0 +1,12 @@
+{
+  "name": "Reino Encantado Montessori",
+  "short_name": "Reino Encantado",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#6FAAC2",
+  "background_color": "#FFFAF3",
+  "display": "standalone",
+  "lang": "pt-BR"
+}
