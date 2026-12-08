@@ -199,9 +199,10 @@
     .hero-fatos{display:flex;gap:2.2rem;margin-top:3rem;flex-wrap:wrap;list-style:none}
     .hero-fatos li{font-size:.92rem;color:#EAF5F9;line-height:1.35}
     .hero-fatos strong{display:block;font-family:'Fredoka',sans-serif;font-weight:500;font-size:1.5rem;color:#fff}
-    .capa{position:relative;min-height:100%;overflow:hidden}
+    .capa{position:relative;min-height:100%}
+    .capa-foto{position:absolute;inset:0;overflow:hidden}
     .capa img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 62%}
-    .capa::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(25,60,78,.55) 0,rgba(25,60,78,0) 22%),linear-gradient(90deg,var(--azul) 0,rgba(111,170,194,0) 14%)}
+    .capa-foto::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(25,60,78,.55) 0,rgba(25,60,78,0) 22%),linear-gradient(90deg,var(--azul) 0,rgba(111,170,194,0) 14%)}
     .selo{position:absolute;left:-70px;bottom:18%;width:150px;color:var(--amarelo);z-index:2}
     .selo svg{width:100%;height:auto;display:block}
     .selo .dentro{position:absolute;inset:16%;border-radius:50%;background:#fff;display:grid;place-items:center}
@@ -210,7 +211,7 @@
     @media (max-width:900px){
       .hero{grid-template-columns:1fr;min-height:0}
       .capa{order:-1;height:62svh;min-height:380px}
-      .capa::before{background:linear-gradient(180deg,rgba(25,60,78,.5) 0,rgba(25,60,78,0) 30%),linear-gradient(0deg,var(--azul) 0,rgba(111,170,194,0) 18%)}
+      .capa-foto::before{background:linear-gradient(180deg,rgba(25,60,78,.5) 0,rgba(25,60,78,0) 30%),linear-gradient(0deg,var(--azul) 0,rgba(111,170,194,0) 18%)}
       .hero-texto{padding:64px 5vw 120px}
       .selo{left:auto;right:5vw;bottom:-44px;width:96px}
     }
@@ -231,7 +232,9 @@
       </ul>
     </div>
     <div class="capa">
-      <img data-parallax="0.12" data-parallax-max="0.05" src="assets/img/capa-1200.webp" srcset="assets/img/capa-700.webp 700w, assets/img/capa-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 52vw" width="1200" height="1429" alt="Menino sorrindo na oficina de culinária da escola" fetchpriority="high" decoding="async">
+      <div class="capa-foto">
+        <img data-parallax="0.12" data-parallax-max="0.05" src="assets/img/capa-1200.webp" srcset="assets/img/capa-700.webp 700w, assets/img/capa-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 52vw" width="1200" height="1429" alt="Menino sorrindo na oficina de culinária da escola" fetchpriority="high" decoding="async">
+      </div>
       <div class="selo" aria-hidden="true"><svg class="gira" viewBox="0 0 100 100"><use href="#i-scallop"/></svg><div class="dentro"><img src="assets/img/castelo.svg" alt="" width="100" height="100"></div></div>
     </div>
     <svg class="onda" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42C260 6 520 74 800 40S1260 8 1440 34V80H0Z" fill="#FFFAF3"/></svg>
