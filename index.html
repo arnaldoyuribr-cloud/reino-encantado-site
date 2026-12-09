@@ -342,7 +342,7 @@
       <div class="faixa-fotos stagger">
         <figure class="foto-revela"><img src="assets/img/pintura-480.webp" width="480" height="720" alt="Criança com as mãos pintadas em atividade sensorial" loading="lazy" decoding="async"></figure>
         <figure class="foto-revela"><img src="assets/img/vespa-480.webp" width="480" height="511" alt="Menino sorridente empurrando uma motoca no pátio" loading="lazy" decoding="async"></figure>
-        <figure class="foto-revela"><img src="assets/img/mangueira-480.webp" width="480" height="511" alt="Bebê se refrescando com água na piscininha" loading="lazy" decoding="async"></figure>
+        <figure class="foto-revela"><img src="assets/img/torre-rosa-480.webp" width="480" height="640" alt="Criança montando a torre rosa, material Montessori" loading="lazy" decoding="async"></figure>
         <figure class="foto-revela"><img src="assets/img/bikes-480.webp" width="480" height="511" alt="Crianças andando de bicicleta de equilíbrio no pátio" loading="lazy" decoding="async"></figure>
         <figure class="foto-revela"><img src="assets/img/fada-480.webp" width="480" height="511" alt="Bebê com asinhas de fada olhando para a câmera" loading="lazy" decoding="async"></figure>
         <figure class="foto-revela"><img src="assets/img/fila-pintura-480.webp" width="480" height="511" alt="Crianças pintando garrafas em atividade ao ar livre" loading="lazy" decoding="async"></figure>
@@ -381,7 +381,45 @@
       </div>
       <div class="dif-foto revelar" data-anim="dir"><div class="foto-revela">
         <img src="assets/img/atividade-1080.webp" srcset="assets/img/atividade-480.webp 480w, assets/img/atividade-1080.webp 1080w" sizes="(max-width: 900px) 90vw, 540px" width="1080" height="1150" alt="Educadora e crianças pintando garrafas no pátio, com o parquinho ao fundo" loading="lazy" decoding="async">
-        </div><div class="selo-flut" data-parallax="-0.08"><strong>Pátio verde</strong><span>Parquinho, gramado e muitas atividades ao ar livre.</span></div>
+        </div><div class="selo-flut" data-parallax="-0.08"><strong>Sala verde</strong><span>Um espaço cheio de verde para aprender, criar e brincar.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVALIAÇÕES GOOGLE ===== -->
+  <style>
+    .avaliacoes{padding-top:0}
+    .aval-box{background:#fff;border-radius:32px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;box-shadow:0 20px 50px rgba(107,60,16,.08);border:2px solid var(--pessego)}
+    .nota-g{text-align:center;line-height:1}
+    .nota-g strong{display:block;font-family:'Fredoka',sans-serif;font-weight:500;font-size:clamp(3.4rem,7vw,4.6rem);color:var(--marrom)}
+    .estrelas{display:flex;gap:4px;justify-content:center;margin:.5rem 0 .6rem;color:#F5B323}
+    .estrelas svg{width:26px;height:26px}
+    .nota-g span{font-size:.9rem;color:var(--suave);font-weight:700}
+    .aval-txt h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-bottom:.5rem}
+    .aval-txt p{color:var(--suave)}
+    .aval-acoes{display:flex;flex-direction:column;gap:.8rem}
+    @media (max-width:900px){.aval-box{grid-template-columns:1fr;text-align:center}.aval-acoes{flex-direction:row;flex-wrap:wrap;justify-content:center}}
+    @media (max-width:600px){.aval-acoes .btn{width:100%}}
+  </style>
+  <section class="avaliacoes" aria-labelledby="t-aval">
+    <div class="container">
+      <div class="aval-box revelar" data-anim="zoom">
+        <div class="nota-g">
+          <strong>5,0</strong>
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>
+          </div>
+          <span>15 avaliações no Google</span>
+        </div>
+        <div class="aval-txt">
+          <p class="rotulo">O que as famílias dizem</p>
+          <h2 id="t-aval">Nota máxima de quem já faz parte do Reino</h2>
+          <p>Leia as avaliações das famílias no Google ou deixe a sua.</p>
+        </div>
+        <div class="aval-acoes">
+          <a class="btn btn-laranja" href="https://maps.google.com/maps?cid=15766214716278219977" target="_blank" rel="noopener">Ver avaliações no Google</a>
+          <a class="btn btn-linha-esc" href="https://search.google.com/local/writereview?placeid=ChIJWetWYAcpoJMRyaRMYMDYzNo" target="_blank" rel="noopener">Deixar uma avaliação</a>
+        </div>
       </div>
     </div>
   </section>
@@ -456,9 +494,9 @@
         <h2 id="t-festa">Kit Festa com a Nonninho</h2>
         <p class="lead">Comemore com a turma, com tudo feito com amor e carinho. Cada combo serve 15 crianças.</p>
         <ul class="combos stagger">
-          <li class="combo"><div><h3>Combo Alegria</h3><p>Bolo com velinha, suco e gelatina</p></div><span class="valor">R$ 120</span></li>
-          <li class="combo"><div><h3>Combo Mágico</h3><p>Bolo com velinha, suco e salgado assado</p></div><span class="valor">R$ 170</span></li>
-          <li class="combo"><div><h3>Combo Encanto</h3><p>Bolo com velinha, suco, salgado assado e brigadeiro (Nido/Infantile)</p></div><span class="valor">R$ 240</span></li>
+          <li class="combo"><div><h3>Combo Alegria</h3><p>Bolo com velinha, suco e gelatina</p></div><span class="valor">R$ 150</span></li>
+          <li class="combo"><div><h3>Combo Mágico</h3><p>Bolo com velinha, suco e salgado assado</p></div><span class="valor">R$ 200</span></li>
+          <li class="combo"><div><h3>Combo Encanto</h3><p>Bolo com velinha, suco, salgado assado e brigadeiro (Nido/Infantile)</p></div><span class="valor">R$ 270</span></li>
         </ul>
         <details class="opcoes">
           <summary>Ver sabores e opções</summary>
